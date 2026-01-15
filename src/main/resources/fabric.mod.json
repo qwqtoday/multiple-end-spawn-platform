@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "multiple-end-spawn-platform",
+	"version": "${version}",
+	"name": "Multiple End Spawn Platform",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/qwqtoday/multiple-end-spawn-platform"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/multiple-end-spawn-platform/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"hk.catgirl.mesp.MultipleEndSpawnPlatform"
+		],
+		"client": [
+			"hk.catgirl.mesp.MultipleEndSpawnPlatformClient"
+		]
+	},
+	"mixins": [
+		"multiple-end-spawn-platform.mixins.json",
+		{
+			"config": "multiple-end-spawn-platform.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
